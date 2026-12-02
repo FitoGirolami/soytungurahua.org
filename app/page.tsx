@@ -39,6 +39,7 @@ export default function Home() {
         </aside>
       </section>
 
+      <section className="statement"><p>Nuevo programa · 2027–2030</p><div><h2>Tungurahua, Patrimonio Vivo</h2><p>Inventario documental y Atlas de Culturas Emergentes.</p><a className="text-link" href="/patrimonio-vivo/">Consultar proyecto →</a></div></section>
       <section className="statement"><p>El territorio no es un producto terminado.</p><h2>Es una conversación que necesita memoria, evidencia y participación.</h2></section>
 
       <section className="section" id="investigacion">
