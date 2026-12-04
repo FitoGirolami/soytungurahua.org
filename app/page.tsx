@@ -15,6 +15,7 @@ const principles = [
 export default function Home() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://soytungurahua.org/#website",name:"Soy Tungurahua.org",url:"https://soytungurahua.org/",inLanguage:"es"},{"@type":"WebPage","@id":"https://soytungurahua.org/#webpage",url:"https://soytungurahua.org/",isPartOf:{"@id":"https://soytungurahua.org/#website"},dateModified:"2026-12-04",inLanguage:"es"}]}) }} />
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Soy Tungurahua — inicio">
           <img src="https://soytungurahua.com/assets/logo-soy-tungurahua-2026.png" alt="Soy Tungurahua" />
