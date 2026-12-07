@@ -31,7 +31,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow">Plataforma independiente de conocimiento territorial</p>
           <h1>Tungurahua<br />se investiga,<br /><em>se documenta.</em></h1>
-          <p className="hero-intro">Un espacio de divulgación para reunir fuentes, investigaciones y preguntas sobre la memoria, la cultura y las transformaciones de la provincia.</p>
+          <p className="hero-intro">Una plataforma documental para comprender Tungurahua a partir de sus fuentes, memorias y transformaciones. Reunimos investigaciones, archivos y preguntas abiertas, diferenciando lo documentado de aquello que todavía requiere trabajo de campo.</p>
           <div className="hero-actions"><a className="button primary" href="#investigacion">Explorar líneas de investigación</a><a className="button secondary" href="#metodo">Conocer el método</a></div>
         </div>
         <aside className="territory-card" aria-label="Alcance territorial">
@@ -46,7 +46,7 @@ export default function Home() {
       <section className="section" id="investigacion">
         <div className="section-heading">
           <div><span className="section-number">01</span><p className="eyebrow">Líneas de investigación</p></div><h2>Conocer antes de repetir.</h2>
-          <p>Organizamos el conocimiento por problemas y relaciones, no como una lista de atractivos. Cada línea puede reunir artículos, documentos, audios, cronologías y fuentes abiertas.</p>
+          <p>Las líneas de investigación permiten relacionar procesos territoriales, actores y fuentes. Los artículos, documentos, audios y cronologías se organizan para facilitar su consulta, contraste y actualización.</p>
         </div>
         <div className="area-grid">{areas.map((area) => <article className="area-card" key={area.number}><span>{area.number}</span><h3>{area.title}</h3><p>{area.text}</p><a href="#archivo" aria-label={`Explorar ${area.title}`}>Explorar línea <b>↗</b></a></article>)}</div>
       </section>
